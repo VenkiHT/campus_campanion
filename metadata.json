@@ -1,0 +1,6 @@
+{
+  "name": "College Companion",
+  "description": "An academic workspace for managing courses, weekly timetables, assignment deadlines, GPA projections, and study sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
